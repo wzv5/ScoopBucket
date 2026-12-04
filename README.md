@@ -32,7 +32,6 @@ A bucket for [Scoop](https://scoop.sh), the Windows command-line installer.
 | oleviewdotnet        | -               | ×        | ×        |
 | openjdk-doc          | -               | ×        | ×        |
 | overture             | -               | ×        | √        |
-| php                  | -               | ×        | √        |
 | phpmyadmin           | -               | √        | √        |
 | pping                | -               | ×        | ×        |
 | pspad                | -               | √        | √        |
