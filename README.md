@@ -42,7 +42,6 @@ A bucket for [Scoop](https://scoop.sh), the Windows command-line installer.
 | rathole              | -               | ×        | ×        |
 | regex-tool           | 正则调试工具    | √        | ×        |
 | sni                  | SNI 代理探测    | √        | ×        |
-| utools               | -               | √        | ×        |
 | vc-ltl               | -               | √        | ×        |
 | vnote                | -               | √        | √        |
 | volumelock           | 音量锁定        | √        | √        |
